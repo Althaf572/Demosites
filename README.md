@@ -1,4 +1,6 @@
 # TradeLinks - Premium Customer-Oriented E-Commerce Platform
+> **Note:** Deployed to GitHub Pages! 🚀
+
 ## Enterprise-Grade Product Ordering Website ($100,000+ Value)
 
 ---
